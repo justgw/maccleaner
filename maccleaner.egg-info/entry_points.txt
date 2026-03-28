@@ -1,0 +1,2 @@
+[console_scripts]
+maccleaner = maccleaner:main
