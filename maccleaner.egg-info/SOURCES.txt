@@ -1,0 +1,8 @@
+README.md
+maccleaner.py
+setup.py
+maccleaner.egg-info/PKG-INFO
+maccleaner.egg-info/SOURCES.txt
+maccleaner.egg-info/dependency_links.txt
+maccleaner.egg-info/entry_points.txt
+maccleaner.egg-info/top_level.txt
